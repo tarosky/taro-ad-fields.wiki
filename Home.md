@@ -1,6 +1,6 @@
 こちらは Taro Ad Fields のWikiです。
 
-> [!INFO]
+> [!TIP]
 > [English Version](./readme-en) is available.
 
 
