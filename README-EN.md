@@ -159,5 +159,5 @@ Write the logic for which contexts are enabled for which positions, as this is d
 ---
 
 <p style="text-align: center;">
-&copy; 2025 [TAROSKY INC.](https://tarosky.co.jp)
+&copy; 2025 <a href="https://tarosky.co.jp">TAROSKY INC.</a>
 </p>
