@@ -1,0 +1,6 @@
+{
+    "no-hard-tabs": false,
+	"MD013": {
+		"line_length": 120
+	}
+}

@@ -1,3 +1,5 @@
+# Taro Ad Fields Wiki
+
 こちらは Taro Ad Fields のWikiです。
 
 > [!TIP]
@@ -33,6 +35,7 @@ add_filter( 'taf_default_positions', function() {
 		'after_content' => [
 			'name' => 'After Content',
 			'description' => 'Displayed just after content.',
+			'contexts'   => [ 'device' ], // 1.3.4からコンテキストを指定すると管理画面で対応が明記されます。
 		],
 	];
 } );
@@ -98,8 +101,7 @@ add_action( 'wp_head', function() {
 	// ユーザーの閲覧環境によってコンテキストの中身を変更します。
 	$contexts   = [ 'all-device' ];
 	$contexts[] = wp_is_mobile() ? 'mobile' : 'pc';
-	do_action( 'head', '', '', 2, $contexts );>
-} );
+	do_action( 'head', '', '', 2, $contexts );
 }, 99 );
 ```
 
@@ -159,6 +161,4 @@ add_filter( 'taf_default_contexts', function( $contexts ) {
 
 ---
 
-<p style="text-align: center;">
-&copy; 2025 <a href="https://tarosky.co.jp">TAROSKY INC.</a>
-</p>
+&copy; 2025 [TAROSKY INC.](https://tarosky.co.jp)
