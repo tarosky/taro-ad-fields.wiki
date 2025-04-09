@@ -3,7 +3,7 @@
 This is the Wiki for Taro Ad Fields.
 
 > [!TIP]
-> [Japanese Version](./Home) is available.
+> [Japanese Version](../wiki) is available.
 
 ## Purpose of this Plugin
 
