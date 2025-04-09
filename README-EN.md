@@ -1,7 +1,9 @@
+# Taro Ad Fields Wiki
+
 This is the Wiki for Taro Ad Fields.
 
 > [!TIP]
-> [Japanese Version](../wiki) is available.
+> [Japanese Version](./Home) is available.
 
 ## Purpose of this Plugin
 
@@ -32,6 +34,7 @@ add_filter( 'taf_default_positions', function() {
 		'after_content' => [
 			'name' => 'After Content',
 			'description' => 'Displayed just after content.',
+			'contexts'   => [ 'device' ], // From version 1.3.4, specifying contexts will be noted in the admin screen.
 		],
 	];
 } );
@@ -158,6 +161,4 @@ Write the logic for which contexts are enabled for which positions, as this is d
 
 ---
 
-<p style="text-align: center;">
-&copy; 2025 <a href="https://tarosky.co.jp">TAROSKY INC.</a>
-</p>
+&copy; 2025 [TAROSKY INC.](https://tarosky.co.jp)
